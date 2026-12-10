@@ -1,0 +1,10 @@
+(version 1)
+(rule "fine_pitch"
+  (condition "A.memberOfFootprint('U2') || B.memberOfFootprint('U2') || A.intersectsCourtyard('U4') || B.intersectsCourtyard('U4')")
+  (constraint clearance (min 0.15mm)))
+(rule "sub_board_edge"
+  (condition "A.NetName == '/BTNB_*' || A.NetName == '/MICB_*'")
+  (constraint edge_clearance (min 0.3mm)))
+(rule "pour_away_from_wire_pads"
+  (condition "A.Type == 'Zone' && (B.memberOfFootprint('J2') || B.memberOfFootprint('J3') || B.memberOfFootprint('J4') || B.memberOfFootprint('J5'))")
+  (constraint clearance (min 0.5mm)))

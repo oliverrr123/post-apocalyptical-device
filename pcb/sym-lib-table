@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "parts") (type "KiCad") (uri "${KIPRJMOD}/parts.kicad_sym") (options "") (descr "LCSC/EasyEDA symbols, checked vs footprints and WIRING.md"))
+	(lib (name "radxa-cm5") (type "KiCad") (uri "${KIPRJMOD}/radxa-cm5.pretty/Radxa_CM5.kicad_sym") (options "") (descr "Radxa CM5 (swdee, MIT)"))
+	(lib (name "lcsc") (type "KiCad") (uri "${KIPRJMOD}/lcsc/lcsc.kicad_sym") (options "") (descr "easyeda2kicad imports"))
+)

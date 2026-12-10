@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "radxa-cm5") (type "KiCad") (uri "${KIPRJMOD}/radxa-cm5.pretty") (options "") (descr "Radxa CM5 (swdee, MIT)"))
+	(lib (name "lcsc") (type "KiCad") (uri "${KIPRJMOD}/lcsc/lcsc.pretty") (options "") (descr ""))
+)
