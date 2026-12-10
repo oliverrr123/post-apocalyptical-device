@@ -1,0 +1,44 @@
+Designator,Qty per board,Description,Manufacturer,Manufacturer part,Footprint,Supplier,Supplier part,Link,Unit price (USD),Total per board (USD),Min order qty
+C1,1,1uF 50V,Samsung Electro-Mechanics,CL10A105KB8NNNC,C_0603_1608Metric,LCSC / JLCPCB,C15849,https://www.lcsc.com/product-detail/C15849.html,0.01,0.01,50
+"C2,C9,C10,C40",4,22uF 25V,Samsung Electro-Mechanics,CL21A226MAQNNNE,C_0805_2012Metric,LCSC / JLCPCB,C45783,https://www.lcsc.com/product-detail/C45783.html,0.08,0.32,20
+C3,1,47 nF,YAGEO,CC0402KRX7R9BB473,C_0402_1005Metric,LCSC / JLCPCB,C272875,https://www.lcsc.com/product-detail/C272875.html,0.01,0.01,100
+"C4,C5,C6,C26,C27",5,10 uF,Samsung Electro-Mechanics,CL21A106KAYNNNE,C_0805_2012Metric,LCSC / JLCPCB,C15850,https://www.lcsc.com/product-detail/C15850.html,0.03,0.15,20
+"C7,C39",2,4.7 uF,Samsung Electro-Mechanics,CL10A475KO8NNNC,C_0603_1608Metric,LCSC / JLCPCB,C19666,https://www.lcsc.com/product-detail/C19666.html,0.02,0.04,10
+"C8,C11,C20,C23,C24,C25,C28,C30,C32,C35,C38",11,100nF,Samsung Electro-Mechanics,CL05B104KO5NNNC,C_0402_1005Metric,LCSC / JLCPCB,C1525,https://www.lcsc.com/product-detail/C1525.html,0.01,0.11,100
+"C12,C14,C15,C16,C18,C19,C21,C22,C29,C31,C36,C37,C41,C43,C44",15,1uF,Samsung Electro-Mechanics,CL05A105KA5NQNC,C_0402_1005Metric,LCSC / JLCPCB,C52923,https://www.lcsc.com/product-detail/C52923.html,0.01,0.15,100
+C13,1,22 nF,FH,0402B223K500NT,C_0402_1005Metric,LCSC / JLCPCB,C1532,https://www.lcsc.com/product-detail/C1532.html,0.01,0.01,100
+"C33,C34",2,10 nF,Samsung Electro-Mechanics,CL05B103KB5NNNC,C_0402_1005Metric,LCSC / JLCPCB,C15195,https://www.lcsc.com/product-detail/C15195.html,0.01,0.02,100
+C42,1,10 uF,Samsung Electro-Mechanics,CL10A106KP8NNNC,C_0603_1608Metric,LCSC / JLCPCB,C19702,https://www.lcsc.com/product-detail/C19702.html,0.02,0.02,20
+D1,1,SMF12A,MDD(Microdiode Semiconductor),SMF12A,D_SOD-123F,LCSC / JLCPCB,C123800,https://www.lcsc.com/product-detail/C123800.html,0.03,0.03,20
+D2,1,LED,Hubei KENTO Elec,KT-0603R,LED_0603_1608Metric,LCSC / JLCPCB,C2286,https://www.lcsc.com/product-detail/C2286.html,0.01,0.01,100
+J1,1,USB_C_Receptacle_USB2.0_16P,HCTL,HC-TYPE C-16P-MM0.54-5A-01,USB-C-SMD_HC-TYPE-C-16P-CB0.8,LCSC / JLCPCB,C5345941,https://www.lcsc.com/product-detail/C5345941.html,0.26,0.26,5
+J8,1,"OK-23GF024-04 display FPC connector (no substitutes); price = CNY 0.6 (bought separately, JLC has no stock price)",,OK-23GF024-04,CONN-SMD_24P-P0.40_OK-23GF024-04,LCSC / JLCPCB,C9900009025,https://jlcpcb.com/partdetail/C9900009025,0.09,0.09,1
+L1,1,2.2 uH,cjiang,FHD4020S-2R2MT,IND-SMD_L4.0-W4.0,LCSC / JLCPCB,C602029,https://www.lcsc.com/product-detail/C602029.html,0.12,0.12,10
+"R1,R2",2,5.1k,UNI-ROYAL,0402WGF5101TCE,R_0402_1005Metric,LCSC / JLCPCB,C25905,https://www.lcsc.com/product-detail/C25905.html,0.01,0.02,100
+R3,1,180,UNI-ROYAL,0402WGF1800TCE,R_0402_1005Metric,LCSC / JLCPCB,C38941,https://www.lcsc.com/product-detail/C38941.html,0.01,0.01,100
+R4,1,30.1k,UNI-ROYAL,0402WGF3012TCE,R_0402_1005Metric,LCSC / JLCPCB,C29402,https://www.lcsc.com/product-detail/C29402.html,0.01,0.01,100
+R5,1,5.23k,UNI-ROYAL,0402WGF5231TCE,R_0402_1005Metric,LCSC / JLCPCB,C25907,https://www.lcsc.com/product-detail/C25907.html,0.01,0.01,100
+R6,1,2.2k,UNI-ROYAL,0402WGF2201TCE,R_0402_1005Metric,LCSC / JLCPCB,C25879,https://www.lcsc.com/product-detail/C25879.html,0.01,0.01,100
+"R7,R8,R22,R23",4,4.7k,UNI-ROYAL,0402WGF4701TCE,R_0402_1005Metric,LCSC / JLCPCB,C25900,https://www.lcsc.com/product-detail/C25900.html,0.01,0.04,100
+"R9,R10,R16,R17,R21",5,10k,UNI-ROYAL,0402WGF1002TCE,R_0402_1005Metric,LCSC / JLCPCB,C25744,https://www.lcsc.com/product-detail/C25744.html,0.01,0.05,100
+"R11,R12,R13,R14,R15",5,10,UNI-ROYAL,0402WGF100JTCE,R_0402_1005Metric,LCSC / JLCPCB,C25077,https://www.lcsc.com/product-detail/C25077.html,0.01,0.05,100
+"R18,R19,R20,R24",4,100k,UNI-ROYAL,0402WGF1003TCE,R_0402_1005Metric,LCSC / JLCPCB,C25741,https://www.lcsc.com/product-detail/C25741.html,0.01,0.04,100
+"SW1,SW4,SW5,SW6",4,B3U-1000P,OMRON,B3U-1000P,KEY-SMD_B3U-1000PM,LCSC / JLCPCB,C231329,https://www.lcsc.com/product-detail/C231329.html,0.17,0.68,5
+U1,1,BQ25895RTW,TI,BQ25895RTWR,Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,LCSC / JLCPCB,C80200,https://www.lcsc.com/product-detail/C80200.html,1.75,1.75,1
+"U2A,U2B,U2C",3,Hirose DF40C-100DS-0.4V,HRS,DF40C-100DS-0.4V(51),Radxa_CM5,LCSC / JLCPCB,C597931,https://www.lcsc.com/product-detail/C597931.html,1.01,3.03,1
+U3,1,MAX17048G+T10,MAXIM,MAX17048G+T10,MAX17048_TDFN-8-EP_2x2,LCSC / JLCPCB,C2682616,https://www.lcsc.com/product-detail/C2682616.html,1.93,1.93,1
+U4,1,ES8311,Everest-semi(Everest Semiconductor),ES8311,VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm,LCSC / JLCPCB,C962342,https://www.lcsc.com/product-detail/C962342.html,0.57,0.57,1
+U5,1,RT9193-33GB,RICHTEK,RT9193-33GB,SOT-23-5,LCSC / JLCPCB,C15651,https://www.lcsc.com/product-detail/C15651.html,0.13,0.13,5
+"U6,U13",2,ME6211C28M5G-N,MICRONE,ME6211C28M5G-N,SOT-23-5,LCSC / JLCPCB,C53099,https://www.lcsc.com/product-detail/C53099.html,0.07,0.14,10
+U7,1,NS4150B,Shenzhen Nsiway Tech,NS4150B,MSOP-8_3x3mm_P0.65mm,LCSC / JLCPCB,C189961,https://www.lcsc.com/product-detail/C189961.html,0.15,0.15,5
+U8,1,TS3USB221ARSER,TI,TS3USB221ARSER,UQFN-10_L2.0-W1.5-P0.50-BL,LCSC / JLCPCB,C128396,https://www.lcsc.com/product-detail/C128396.html,0.24,0.24,5
+U9,1,XC6206P332MR-G,TOREX,XC6206P332MR-G,SOT-23-3,LCSC / JLCPCB,C5446,https://www.lcsc.com/product-detail/C5446.html,0.14,0.14,5
+U10,1,USBLC6-2SC6,ST,USBLC6-2SC6,SOT-23-6,LCSC / JLCPCB,C7519,https://www.lcsc.com/product-detail/C7519.html,0.18,0.18,5
+U11,1,IM73A135V01XTSA1,Infineon Technologies,IM73A135V01XTSA1,MIC-SMD_5P-L4.0-W3.0-P0.70-TR_IM69D130V01,LCSC / JLCPCB,C3171831,https://jlcpcb.com/partdetail/C3171831,2.92,2.92,1
+U12,1,ME6211C33M5G-N,MICRONE,ME6211C33M5G-N,SOT-23-5,LCSC / JLCPCB,C82942,https://www.lcsc.com/product-detail/C82942.html,0.06,0.06,10
+(PCB),1,"4-layer 1.0 mm carrier PCB, panel with button + mic sub-boards; price = JLCPCB 5 pcs ENIG + resin-filled vias (CNY 396) / 5",JLCPCB,,,JLCPCB,,https://jlcpcb.com/,11.85,11.85,5
+(module),1,"Radxa CM5 compute module, RK3588S2, 8 GB / 64 GB eMMC; price = Radxa official Taobao store (CNY 1499)",Radxa,CM5,,Radxa,,https://radxa.com/products/cm/cm5,224.21,224.21,1
+(display),1,"2.06"" AMOLED 410x502, MIPI, 24-pin FPC (plugs into J8); datasheet in datasheets/PY206-W09MIPI-V1.pdf; other 2.06"" 410x502 MIPI AMOLEDs: check the FPC pinout against that datasheet first; price = CNY 36.6",Shenzhen P&O Technology,PY206-W09MIPI-V1,,Shenzhen P&O Technology,,https://www.aliexpress.com/w/wholesale-2.06-inch-amoled-410x502.html,5.47,5.47,1
+J4,1,"Any 8 ohm micro speaker, max 6 mm tall, with wire leads (soldered to J4); price = CNY 1",,,,Any electronics market / AliExpress / Taobao,,https://www.aliexpress.com/w/wholesale-8-ohm-1206-micro-speaker.html,0.15,0.15,1
+J2,1,"Any 1S 3.7 V LiPo pack, ~5000 mAh, with built-in protection board (external, forearm); price = CNY 22 (CNY 20 pack + CNY 2 to solder on the NTC thermistor)",,,,Any electronics market / AliExpress / Taobao,,https://www.aliexpress.com/w/wholesale-1s-3.7v-5000mah-lipo-battery.html,3.29,3.29,1
+TOTAL,,"Per board, excl. shipping and SMT assembly; unit prices rounded up to whole cents; FX 1 USD = 6.686 CNY",,,,,,,,258.48,
